@@ -1,3 +1,3 @@
 ```
-$ go get -u github.com/hahwul/dalfox
+$ go get -u github.com/hahwul/dalfox/cmd/dalfox
 ```
