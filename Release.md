@@ -1,0 +1,21 @@
+## Release
+1) Push all commit
+2) set git tag
+```
+$ git tag -a v1.2.1 -m "test goreleaser" 
+```
+3) run goreleaser
+```
+$ goreleaser release --rm-dist
+```
+
+## Pre-setting
+https://goreleaser.com/quick-start/
+1) Set git token
+```
+$export GITHUB_TOKEN="YOUR_GH_TOKEN"
+```
+2) Login snapcraft
+```
+$ snapcraft login
+```
