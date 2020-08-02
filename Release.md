@@ -15,6 +15,9 @@ https://snapcraft.io/dalfox
 ## Homebrew
 https://github.com/hahwul/homebrew-dalfox
 
+## Dockerhub
+https://hub.docker.com/r/hahwul/dalfox
+
 ## Pre-setting
 https://goreleaser.com/quick-start/
 1) Set git token
