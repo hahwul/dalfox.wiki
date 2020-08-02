@@ -32,3 +32,7 @@ $export GITHUB_TOKEN="YOUR_GH_TOKEN"
 ```
 $ snapcraft login
 ```
+3) Login dockerhub
+```
+$ sudo docker login
+```
