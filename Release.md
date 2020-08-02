@@ -9,6 +9,12 @@ $ git tag -a v1.2.1 -m "test goreleaser"
 $ goreleaser release --rm-dist
 ```
 
+## Snapcraft
+https://snapcraft.io/dalfox
+
+## Homebrew
+https://github.com/hahwul/homebrew-dalfox
+
 ## Pre-setting
 https://goreleaser.com/quick-start/
 1) Set git token
