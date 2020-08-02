@@ -8,6 +8,10 @@ $ git tag -a v1.2.1 -m "test goreleaser"
 ```
 $ goreleaser release --rm-dist
 ```
+4) docker release
+```
+$ sudo docker push hahwul/dalfox:v1.2.1
+``` 
 
 ## Snapcraft
 https://snapcraft.io/dalfox
