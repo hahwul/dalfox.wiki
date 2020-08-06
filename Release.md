@@ -8,10 +8,15 @@ $ git tag -a v1.2.1 -m "test goreleaser"
 ```
 $ goreleaser release --rm-dist
 ```
-4) docker release
+4) docker hub release
 ```
 $ sudo docker push hahwul/dalfox:v1.2.1
 ``` 
+5) github docker package
+```
+$ sudo docker tag dalfox docker.pkg.github.com/hahwul/dalfox/dalfox:VERSION
+$ sudo docker push docker.pkg.github.com/hahwul/dalfox/dalfox:VERSION
+```
 
 ## Snapcraft
 https://snapcraft.io/dalfox
@@ -35,4 +40,8 @@ $ snapcraft login
 3) Login dockerhub
 ```
 $ sudo docker login
+```
+4) Login github docker 
+```
+$ sudo docker login docker.pkg.github.com -u hahwul
 ```
