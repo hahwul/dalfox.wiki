@@ -1,19 +1,19 @@
 ## Release
-1) Push all commit
-2) set git tag
+1) Push all commit, reclone repo
+2) set git tag (배포서버)
 ```
 $ git tag -a v1.2.1 -m "test goreleaser" 
 ```
-3) run goreleaser
+3) run goreleaser (배포서버)
 ```
 $ goreleaser release --rm-dist
 ```
-4) docker hub release
+4) docker hub release (맥북)
 ```
 $ docker build --tag hahwul/dalfox:v2.0.0 .
 $ docker push hahwul/dalfox:v2.0.0
 ``` 
-5) github docker package
+5) github docker package (맥북)
 ```
 $ sudo docker tag dalfox docker.pkg.github.com/hahwul/dalfox/dalfox:VERSION
 $ sudo docker push docker.pkg.github.com/hahwul/dalfox/dalfox:VERSION
