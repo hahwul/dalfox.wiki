@@ -10,7 +10,8 @@ $ goreleaser release --rm-dist
 ```
 4) docker hub release
 ```
-$ sudo docker push hahwul/dalfox:v1.2.1
+$ docker build --tag hahwul/dalfox:v2.0.0 .
+$ docker push hahwul/dalfox:v2.0.0
 ``` 
 5) github docker package
 ```
