@@ -20,8 +20,8 @@ $ docker push hahwul/dalfox:v2.0.0
 5) github docker package (맥북)
 ```
 $ cat ~/.config/docker_c | docker login docker.pkg.github.com -u hahwul --password-stdin
-$ sudo docker tag dalfox docker.pkg.github.com/hahwul/dalfox/dalfox:VERSION
-$ sudo docker push docker.pkg.github.com/hahwul/dalfox/dalfox:VERSION
+$ sudo docker tag dalfox docker.pkg.github.com/hahwul/dalfox/dalfox:v2.0.0
+$ sudo docker push docker.pkg.github.com/hahwul/dalfox/dalfox:v2.0.0
 ```
 
 ## Snapcraft
