@@ -1,1 +1,1 @@
-[https://dalfox.hahwul.com/docs/home/](https://dalfox.hahwul.com/docs/home/) is the latest wiki.
+Moved wiki to [https://dalfox.hahwul.com/docs/home/](https://dalfox.hahwul.com/docs/home/). this is the latest wiki.
